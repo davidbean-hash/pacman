@@ -17,7 +17,7 @@ class Maze:
         Args:
             layout: Optional 2D array representing maze layout. If None, uses default.
         """
-        self.layout = layout or MAZE_LAYOUT
+        self.layout = layout if layout is not None else MAZE_LAYOUT
         self.height = len(self.layout)
         self.width = len(self.layout[0]) if self.height > 0 else 0
         self.dots_remaining = 0

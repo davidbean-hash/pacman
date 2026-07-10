@@ -1,0 +1,96 @@
+2026-07-10 09:23:17 - pacman - INFO - grid.py:61 - Maze validation passed
+2026-07-10 09:23:17 - pacman - INFO - grid.py:26 - Maze initialized: 26x21, 64 dots
+2026-07-10 09:23:17 - pacman - INFO - grid.py:61 - Maze validation passed
+2026-07-10 09:23:17 - pacman - INFO - grid.py:26 - Maze initialized: 26x21, 64 dots
+2026-07-10 09:23:17 - pacman - INFO - grid.py:61 - Maze validation passed
+2026-07-10 09:23:17 - pacman - INFO - grid.py:26 - Maze initialized: 26x21, 64 dots
+2026-07-10 09:23:17 - pacman - INFO - grid.py:61 - Maze validation passed
+2026-07-10 09:23:17 - pacman - INFO - grid.py:26 - Maze initialized: 26x21, 64 dots
+2026-07-10 09:23:17 - pacman - INFO - grid.py:61 - Maze validation passed
+2026-07-10 09:23:17 - pacman - INFO - grid.py:26 - Maze initialized: 26x21, 64 dots
+2026-07-10 09:23:17 - pacman - INFO - grid.py:61 - Maze validation passed
+2026-07-10 09:23:17 - pacman - INFO - grid.py:26 - Maze initialized: 26x21, 64 dots
+2026-07-10 09:23:17 - pacman - INFO - grid.py:61 - Maze validation passed
+2026-07-10 09:23:17 - pacman - INFO - grid.py:26 - Maze initialized: 26x21, 64 dots
+2026-07-10 09:23:17 - pacman - INFO - grid.py:61 - Maze validation passed
+2026-07-10 09:23:17 - pacman - INFO - grid.py:26 - Maze initialized: 26x21, 64 dots
+2026-07-10 09:23:17 - pacman - INFO - grid.py:61 - Maze validation passed
+2026-07-10 09:23:17 - pacman - INFO - grid.py:26 - Maze initialized: 26x21, 64 dots
+2026-07-10 09:23:17 - pacman - INFO - grid.py:61 - Maze validation passed
+2026-07-10 09:23:17 - pacman - INFO - grid.py:26 - Maze initialized: 26x21, 64 dots
+2026-07-10 09:23:17 - pacman - INFO - grid.py:61 - Maze validation passed
+2026-07-10 09:23:17 - pacman - INFO - grid.py:26 - Maze initialized: 26x21, 64 dots
+2026-07-10 09:23:17 - pacman - INFO - grid.py:61 - Maze validation passed
+2026-07-10 09:23:17 - pacman - INFO - grid.py:26 - Maze initialized: 26x21, 63 dots
+2026-07-10 09:23:17 - pacman - INFO - grid.py:61 - Maze validation passed
+2026-07-10 09:23:17 - pacman - INFO - grid.py:26 - Maze initialized: 26x21, 63 dots
+2026-07-10 09:23:17 - pacman - INFO - grid.py:61 - Maze validation passed
+2026-07-10 09:23:17 - pacman - INFO - grid.py:26 - Maze initialized: 26x21, 63 dots
+2026-07-10 09:23:17 - pacman - INFO - grid.py:61 - Maze validation passed
+2026-07-10 09:23:17 - pacman - INFO - grid.py:26 - Maze initialized: 26x21, 63 dots
+2026-07-10 09:23:17 - pacman - INFO - grid.py:61 - Maze validation passed
+2026-07-10 09:23:17 - pacman - INFO - grid.py:26 - Maze initialized: 26x21, 63 dots
+2026-07-10 09:23:17 - pacman - INFO - grid.py:61 - Maze validation passed
+2026-07-10 09:23:17 - pacman - INFO - grid.py:26 - Maze initialized: 26x21, 63 dots
+2026-07-10 09:23:17 - pacman - INFO - grid.py:61 - Maze validation passed
+2026-07-10 09:23:17 - pacman - INFO - grid.py:26 - Maze initialized: 26x21, 63 dots
+2026-07-10 09:23:17 - pacman - INFO - ghost.py:35 - Ghost initialized at (1, 1) with color (255, 0, 0)
+2026-07-10 09:23:17 - pacman - INFO - grid.py:61 - Maze validation passed
+2026-07-10 09:23:17 - pacman - INFO - grid.py:26 - Maze initialized: 26x21, 63 dots
+2026-07-10 09:23:17 - pacman - INFO - ghost.py:35 - Ghost initialized at (1, 1) with color (255, 0, 0)
+2026-07-10 09:23:17 - pacman - INFO - grid.py:61 - Maze validation passed
+2026-07-10 09:23:17 - pacman - INFO - grid.py:26 - Maze initialized: 26x21, 63 dots
+2026-07-10 09:23:17 - pacman - INFO - grid.py:61 - Maze validation passed
+2026-07-10 09:23:17 - pacman - INFO - grid.py:26 - Maze initialized: 26x21, 63 dots
+2026-07-10 09:23:17 - pacman - INFO - pacman.py:164 - Pac-Man reset to spawn position
+2026-07-10 09:23:17 - pacman - INFO - grid.py:61 - Maze validation passed
+2026-07-10 09:23:17 - pacman - INFO - grid.py:26 - Maze initialized: 26x21, 63 dots
+2026-07-10 09:23:17 - pacman - INFO - ghost.py:35 - Ghost initialized at (1, 1) with color (255, 0, 0)
+2026-07-10 09:23:17 - pacman - INFO - ghost.py:160 - Ghost reset to spawn position (1, 1)
+2026-07-10 09:23:31 - pacman - INFO - grid.py:61 - Maze validation passed
+2026-07-10 09:23:31 - pacman - INFO - grid.py:26 - Maze initialized: 26x21, 64 dots
+2026-07-10 09:23:31 - pacman - INFO - grid.py:61 - Maze validation passed
+2026-07-10 09:23:31 - pacman - INFO - grid.py:26 - Maze initialized: 26x21, 64 dots
+2026-07-10 09:23:31 - pacman - INFO - grid.py:61 - Maze validation passed
+2026-07-10 09:23:31 - pacman - INFO - grid.py:26 - Maze initialized: 26x21, 64 dots
+2026-07-10 09:23:31 - pacman - INFO - grid.py:61 - Maze validation passed
+2026-07-10 09:23:31 - pacman - INFO - grid.py:26 - Maze initialized: 26x21, 64 dots
+2026-07-10 09:23:31 - pacman - INFO - grid.py:61 - Maze validation passed
+2026-07-10 09:23:31 - pacman - INFO - grid.py:26 - Maze initialized: 26x21, 64 dots
+2026-07-10 09:23:31 - pacman - INFO - grid.py:61 - Maze validation passed
+2026-07-10 09:23:31 - pacman - INFO - grid.py:26 - Maze initialized: 26x21, 64 dots
+2026-07-10 09:23:31 - pacman - INFO - grid.py:61 - Maze validation passed
+2026-07-10 09:23:31 - pacman - INFO - grid.py:26 - Maze initialized: 26x21, 64 dots
+2026-07-10 09:23:31 - pacman - INFO - grid.py:61 - Maze validation passed
+2026-07-10 09:23:31 - pacman - INFO - grid.py:26 - Maze initialized: 26x21, 64 dots
+2026-07-10 09:23:31 - pacman - INFO - grid.py:61 - Maze validation passed
+2026-07-10 09:23:31 - pacman - INFO - grid.py:26 - Maze initialized: 26x21, 64 dots
+2026-07-10 09:23:31 - pacman - INFO - grid.py:61 - Maze validation passed
+2026-07-10 09:23:31 - pacman - INFO - grid.py:26 - Maze initialized: 26x21, 64 dots
+2026-07-10 09:23:31 - pacman - INFO - grid.py:61 - Maze validation passed
+2026-07-10 09:23:31 - pacman - INFO - grid.py:26 - Maze initialized: 26x21, 63 dots
+2026-07-10 09:23:31 - pacman - INFO - grid.py:61 - Maze validation passed
+2026-07-10 09:23:31 - pacman - INFO - grid.py:26 - Maze initialized: 26x21, 63 dots
+2026-07-10 09:23:31 - pacman - INFO - grid.py:61 - Maze validation passed
+2026-07-10 09:23:31 - pacman - INFO - grid.py:26 - Maze initialized: 26x21, 63 dots
+2026-07-10 09:23:31 - pacman - INFO - grid.py:61 - Maze validation passed
+2026-07-10 09:23:31 - pacman - INFO - grid.py:26 - Maze initialized: 26x21, 63 dots
+2026-07-10 09:23:31 - pacman - INFO - grid.py:61 - Maze validation passed
+2026-07-10 09:23:31 - pacman - INFO - grid.py:26 - Maze initialized: 26x21, 63 dots
+2026-07-10 09:23:31 - pacman - INFO - grid.py:61 - Maze validation passed
+2026-07-10 09:23:31 - pacman - INFO - grid.py:26 - Maze initialized: 26x21, 63 dots
+2026-07-10 09:23:31 - pacman - INFO - grid.py:61 - Maze validation passed
+2026-07-10 09:23:31 - pacman - INFO - grid.py:26 - Maze initialized: 26x21, 63 dots
+2026-07-10 09:23:31 - pacman - INFO - ghost.py:35 - Ghost initialized at (1, 1) with color (255, 0, 0)
+2026-07-10 09:23:31 - pacman - INFO - grid.py:61 - Maze validation passed
+2026-07-10 09:23:31 - pacman - INFO - grid.py:26 - Maze initialized: 26x21, 63 dots
+2026-07-10 09:23:31 - pacman - INFO - ghost.py:35 - Ghost initialized at (1, 1) with color (255, 0, 0)
+2026-07-10 09:23:31 - pacman - INFO - grid.py:61 - Maze validation passed
+2026-07-10 09:23:31 - pacman - INFO - grid.py:26 - Maze initialized: 26x21, 63 dots
+2026-07-10 09:23:31 - pacman - INFO - grid.py:61 - Maze validation passed
+2026-07-10 09:23:31 - pacman - INFO - grid.py:26 - Maze initialized: 26x21, 63 dots
+2026-07-10 09:23:31 - pacman - INFO - pacman.py:164 - Pac-Man reset to spawn position
+2026-07-10 09:23:31 - pacman - INFO - grid.py:61 - Maze validation passed
+2026-07-10 09:23:31 - pacman - INFO - grid.py:26 - Maze initialized: 26x21, 63 dots
+2026-07-10 09:23:31 - pacman - INFO - ghost.py:35 - Ghost initialized at (1, 1) with color (255, 0, 0)
+2026-07-10 09:23:31 - pacman - INFO - ghost.py:160 - Ghost reset to spawn position (1, 1)

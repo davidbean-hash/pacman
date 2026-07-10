@@ -112,8 +112,8 @@ class CollisionDetector:
         grid_x, grid_y = entity.get_grid_position()
         pixel_x, pixel_y = self.maze.grid_to_pixel(grid_x, grid_y)
         
-        # Allow small tolerance
-        tolerance = entity.speed
+        # Allow small tolerance (1 pixel for precise alignment)
+        tolerance = 1.0
         return (abs(x - pixel_x) < tolerance and 
                 abs(y - pixel_y) < tolerance)
     
